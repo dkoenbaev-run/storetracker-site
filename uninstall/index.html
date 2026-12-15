@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Sales Tracker was removed</title>
+  <meta name="description" content="Tell us why you removed Shopify Sales Tracker. One click helps us make it better.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="128x128" href="../img/icon-128.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../img/icon-48.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<!-- Opened by Chrome right after the extension is removed (chrome.runtime.setUninstallURL).
+     Query: ?v=<extension version>&lang=<Chrome UI language>. English only. -->
+<body>
+  <main class="page bye">
+    <img class="logo" src="../img/icon-128.png" width="64" height="64" alt="">
+    <h1>Shopify Sales Tracker was removed</h1>
+    <p class="lead">Sorry to see you go. Why did you remove it? One click helps us make it better.</p>
+
+    <form class="bye-form" id="bye-form" novalidate>
+      <fieldset class="reasons">
+        <legend class="sr-only">Why did you remove Shopify Sales Tracker?</legend>
+        <label class="reason"><input type="radio" name="reason" value="It didn't work on the store I needed"><span>It didn't work on the store I needed</span></label>
+        <label class="reason"><input type="radio" name="reason" value="Not enough useful data yet"><span>Not enough useful data yet</span></label>
+        <label class="reason"><input type="radio" name="reason" value="I need to track more stores"><span>I need to track more stores</span></label>
+        <label class="reason"><input type="radio" name="reason" value="I found another tool"><span>I found another tool</span></label>
+        <label class="reason"><input type="radio" name="reason" value="I only needed it once"><span>I only needed it once</span></label>
+        <label class="reason"><input type="radio" name="reason" value="Other"><span>Other</span></label>
+      </fieldset>
+
+      <label class="comment-label" for="comment">What should we improve? (optional)</label>
+      <textarea id="comment" name="comment" rows="3" maxlength="2000"></textarea>
+
+      <button class="btn" type="submit" id="send" disabled>Send</button>
+      <p class="form-error" id="form-error" role="alert" hidden>Couldn't send your answer. Please check your connection and try again.</p>
+    </form>
+
+    <div class="thanks" id="thanks" hidden tabindex="-1">
+      <h2>Thank you!</h2>
+      <p>Your answer helps us make Shopify Sales Tracker better.</p>
+    </div>
+
+    <!-- Shown by app.js once STORE_EXTENSION_ID is set (the extension is published). -->
+    <p class="bye-links" id="reinstall-wrap" hidden>
+      <a id="reinstall" href="#">Removed by mistake? Install Shopify Sales Tracker again</a>
+    </p>
+  </main>
+  <footer class="credits">
+    <p>Not affiliated with Shopify Inc. <a href="../privacy/">Privacy policy</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

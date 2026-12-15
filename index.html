@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Shopify Sales Tracker!</title>
+  <meta name="description" content="Shopify Sales Tracker is installed. Pin it to your toolbar and learn how to track competitor Shopify stores.">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Welcome to Shopify Sales Tracker!">
+  <meta property="og:description" content="Pin Shopify Sales Tracker to your toolbar and track your first competitor store.">
+  <meta property="og:image" content="https://storetracker.app/img/icon-128.png">
+  <meta property="og:url" content="https://storetracker.app/">
+  <link rel="icon" type="image/png" sizes="128x128" href="img/icon-128.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="img/icon-48.png">
+  <link rel="apple-touch-icon" href="img/icon-128.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- data-mode: "pin" (extension hidden in the puzzle menu) or "usage" (already pinned). Set by app.js. -->
+<body data-mode="pin">
+  <main class="page">
+
+    <!-- Mode 1: the extension is NOT pinned — show how to pin it. -->
+    <section class="mode mode-pin" aria-labelledby="pin-title">
+      <img class="logo" src="img/icon-128.png" width="64" height="64" alt="">
+      <h1 id="pin-title">Shopify Sales Tracker is installed!</h1>
+      <p class="lead">Click the Extensions puzzle-piece icon <span class="n">1</span> in the top-right corner of Chrome. Then click the pin icon <span class="n">2</span> next to Shopify Sales Tracker:</p>
+      <figure class="shot">
+        <img src="img/pin-steps.png" width="2174" height="996" alt="Chrome toolbar: the puzzle-piece icon (1) opens the Extensions menu, and the pin icon (2) next to Shopify Sales Tracker keeps it on the toolbar" loading="lazy">
+      </figure>
+      <p class="lead">Then open any Shopify store and click the Shopify Sales Tracker icon <span class="n">3</span>.</p>
+      <figure class="shot">
+        <img src="img/open-extension.png" width="2174" height="936" alt="A Shopify store open in Chrome, with the Shopify Sales Tracker icon (3) pinned to the toolbar" loading="lazy">
+      </figure>
+      <p class="switch">
+        Already pinned? <a href="#usage" data-switch="usage">Learn how to use Shopify Sales Tracker.</a>
+      </p>
+    </section>
+
+    <!-- Mode 2: the extension IS pinned — a short guide to the product. -->
+    <section class="mode mode-usage" aria-labelledby="usage-title">
+      <img class="logo" src="img/icon-128.png" width="64" height="64" alt="">
+      <h1 id="usage-title">Shopify Sales Tracker is ready!</h1>
+      <p class="lead">It's already on your toolbar. Here's how to watch your first competitor in four steps.</p>
+
+      <figure class="shot shot-toolbar">
+        <picture>
+          <source media="(max-width: 720px)" srcset="img/toolbar-click-mobile.png" width="900" height="396">
+          <img src="img/toolbar-click.png" width="2174" height="396" alt="Clicking the Shopify Sales Tracker icon on the Chrome toolbar while a store is open" loading="lazy">
+        </picture>
+        <figcaption>Click the Shopify Sales Tracker icon while a store is open in the current tab.</figcaption>
+      </figure>
+
+      <ol class="steps">
+        <li class="step">
+          <div class="step-text">
+            <h2><span class="num">1</span>Open a store and click the icon</h2>
+            <p>Open a competitor's Shopify store in Chrome and click the Shopify Sales Tracker icon.</p>
+            <p>You'll see its <b>Products</b> count, <b>Price range</b>, the store's own <b>Best sellers</b>, what was <b>Recently added</b>, and the <b>Theme and apps</b> it runs. Gift cards and $0 items are left out. No sign-up needed.</p>
+          </div>
+          <figure class="popup"><img src="img/popup-preview.png" width="808" height="2912" alt="Pop-up for Northvale Supply: 15 products, the price range, five best sellers, three recently added products, the Dawn theme with apps such as Judge.me, Klaviyo and Klarna, and the Track this store button" loading="lazy"></figure>
+        </li>
+
+        <li class="step">
+          <div class="step-text">
+            <h2><span class="num">2</span>Track the store</h2>
+            <p>Click <b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Track this store</b> and click <b>Allow</b> when Chrome asks for access to this site. You can track up to 5 stores.</p>
+            <p class="aside">Chrome's dialog says the extension can &ldquo;read and change your data&rdquo; on that site. That is Chrome's standard wording for any site access. Shopify Sales Tracker only reads the store's public catalog, never changes anything, and asks only for the stores you track.</p>
+            <p>The extension then checks the store every hour (every 3 hours if it has more than 2,000 products) while Chrome is open, and catches up at the next start after a break. Click the icon on the store's page at any time to see the <b>Last 7 days</b>: new products, sold-out variants, price changes, and <b>What's selling</b> with each product's move since yesterday and over the week.</p>
+          </div>
+          <figure class="popup"><img src="img/popup-tracked.png" width="808" height="1788" alt="Pop-up for a tracked store: new products, sold out and price changes in the last 7 days, and the What's selling list with weekly moves" loading="lazy"></figure>
+        </li>
+
+        <li class="step step-wide">
+          <div class="step-text">
+            <h2><span class="num">3</span>Open the dashboard</h2>
+            <p>Click <b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>Open dashboard</b> at the bottom of the pop-up to see all your stores in one place.</p>
+            <p><b>What's selling</b> ranks products by sold-out variants and the store's own best-selling order. <b>New products</b>, <b>Prices</b>, and <b>Stock</b> list every change, and <b>Theme and apps</b> shows what the store is built with. <b>All changes</b> puts every store's news in one list, <b>Compare</b> shows your competitors side by side, and <b>History</b> under a product lists all its price and stock changes. Click <b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>Check now</b> to check a store right away.</p>
+          </div>
+          <figure class="popup"><img src="img/dashboard-selling.png" width="2216" height="1296" alt="Dashboard with three tracked stores and the What's selling tab of Northvale Supply" loading="lazy"></figure>
+        </li>
+
+        <li class="step step-half">
+          <div class="step-text">
+            <h2><span class="num">4</span>Choose your alerts</h2>
+            <p>Click <b class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>Notifications</b> in the top-right corner of the dashboard.</p>
+            <p>Choose what you want to hear about: a product that enters the <b>top 10 best sellers</b>, <b>New products</b>, <b>Price changes and discounts</b>, or <b>Sold out and back in stock</b>. Skip small price changes with <b>Smallest price change</b>, or follow only the top 30 best sellers. Alerts arrive after each check while Chrome is open.</p>
+          </div>
+          <figure class="popup"><img src="img/dashboard-alerts.png" width="1072" height="1120" alt="Notifications settings in the dashboard: top 10 best sellers, New products and Price changes and discounts are on with any price change, only the top 30 is off, Sold out and back in stock is off" loading="lazy"></figure>
+        </li>
+      </ol>
+
+      <p class="estimate">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <span>Products, prices and stock are read from each store's public catalog, check after check. Demand is inferred from them: sold-out variants, the store's own best-seller ranking, launches, and price changes. Shopify doesn't publish other stores' real orders or revenue, so the extension never shows made-up sales numbers.</span>
+      </p>
+
+      <p class="switch">
+        Don't see the icon on your toolbar? <a href="#pin" data-switch="pin">Learn how to pin it.</a>
+      </p>
+    </section>
+
+  </main>
+  <footer class="credits">
+    <p>Shopify Sales Tracker is an independent tool. Not affiliated with Shopify Inc. <a href="privacy/">Privacy policy</a> · <a href="mailto:dkoenbaev@gmail.com">Contact</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
